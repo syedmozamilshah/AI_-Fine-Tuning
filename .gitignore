@@ -1,0 +1,101 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Ignore model weight files
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.tflite
+
+# Ignore adapters and LoRA weights
+adapter_model.*
+adapter_config.json
+
+# Ignore tokenizer artifacts
+tokenizer/
+tokenizer_config.json
+special_tokens_map.json
+added_tokens.json
+vocab.json
+merges.txt
+spiece.model
+
+# Ignore Jinja templates from HF
+*.jinja
+
+# Ignore LLM configs
+config.json
+generation_config.json
+
+# Ignore HuggingFace training/output folders
+runs/
+outputs/
+checkpoints/
+
+# Ignore any folder named "model" or "models" if it contains weights
+models/
+model/
+
+
+# Model files (large files - use Git LFS if needed)
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.h5
+*.pkl
+*.pickle
+
+# Datasets (large files)
+*.jsonl
+*.csv
+*.parquet
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Model zips
+*.zip
+
+# Temporary files
+*.tmp
+*.temp
